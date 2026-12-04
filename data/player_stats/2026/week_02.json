@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 2,
-  "generated_at": "2026-12-04T16:45:32Z",
+  "generated_at": "2026-12-04T23:42:33Z",
   "players": [
     {
       "player_id": "6462",
@@ -36528,16 +36528,6 @@
       "name": null,
       "team": null,
       "pos": null,
-      "opp": null,
-      "targets": 0.0,
-      "rush_att": 0.0,
-      "fantasy_pts": 0.0
-    },
-    {
-      "player_id": "5172",
-      "name": "Alvin Jones",
-      "team": null,
-      "pos": "ILB",
       "opp": null,
       "targets": 0.0,
       "rush_att": 0.0,

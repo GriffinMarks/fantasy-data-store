@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-04T16:45:36Z",
+  "generated_at": "2026-12-04T23:42:40Z",
   "players": [
     {
       "player_id": "13569",
@@ -7944,15 +7944,6 @@
       "player_id": "4561",
       "name": "Alvin Hill",
       "pos": "CB",
-      "games": 13,
-      "ppg": 0.0,
-      "tgt_pg": 0.0,
-      "rush_att_pg": 0.0
-    },
-    {
-      "player_id": "5172",
-      "name": "Alvin Jones",
-      "pos": "ILB",
       "games": 13,
       "ppg": 0.0,
       "tgt_pg": 0.0,
