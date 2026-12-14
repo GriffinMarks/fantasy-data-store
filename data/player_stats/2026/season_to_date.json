@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-13T12:44:59Z",
+  "generated_at": "2026-12-14T04:16:18Z",
   "players": [
     {
       "player_id": "13569",
@@ -6306,15 +6306,6 @@
       "player_id": "6544",
       "name": "Aaron Adeoye",
       "pos": "LB",
-      "games": 14,
-      "ppg": 0.0,
-      "tgt_pg": 0.0,
-      "rush_att_pg": 0.0
-    },
-    {
-      "player_id": "4683",
-      "name": "Aaron Bailey",
-      "pos": "QB",
       "games": 14,
       "ppg": 0.0,
       "tgt_pg": 0.0,

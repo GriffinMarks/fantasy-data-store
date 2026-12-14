@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 6,
-  "generated_at": "2026-12-13T12:44:56Z",
+  "generated_at": "2026-12-14T04:16:16Z",
   "players": [
     {
       "player_id": "6462",
@@ -65708,16 +65708,6 @@
       "name": "Jared Harrison-Hunte",
       "team": "CAR",
       "pos": "DT",
-      "opp": null,
-      "targets": 0.0,
-      "rush_att": 0.0,
-      "fantasy_pts": 0.0
-    },
-    {
-      "player_id": "4683",
-      "name": "Aaron Bailey",
-      "team": "BAL",
-      "pos": "QB",
       "opp": null,
       "targets": 0.0,
       "rush_att": 0.0,
