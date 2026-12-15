@@ -1,0 +1,281 @@
+{
+  "season": 2026,
+  "week": 15,
+  "generated_at": "2026-12-15T16:34:11Z",
+  "league_id": "1262790170931892224",
+  "games": [
+    {
+      "matchup_id": 0,
+      "teams": [
+        {
+          "roster_id": 6,
+          "owner": "Im not paying",
+          "starters": [
+            "11566",
+            "3309",
+            "12527",
+            "9500",
+            "6699",
+            "7553",
+            "0",
+            "2747",
+            "SEA"
+          ],
+          "points": 92.1,
+          "projected_points": null
+        },
+        {
+          "roster_id": 12,
+          "owner": "Lights, Camera, Jackson",
+          "starters": [
+            "4881",
+            "7588",
+            "5892",
+            "6794",
+            "5955",
+            "4217",
+            "8136",
+            "11539",
+            "DET"
+          ],
+          "points": 80.5,
+          "projected_points": null
+        }
+      ]
+    },
+    {
+      "matchup_id": 1,
+      "teams": [
+        {
+          "roster_id": 2,
+          "owner": "Waiver Wire Warrior ",
+          "starters": [
+            "2307",
+            "9509",
+            "8228",
+            "5859",
+            "8137",
+            "8130",
+            "12526",
+            "3451",
+            "PIT"
+          ],
+          "points": 136.34,
+          "projected_points": null
+        },
+        {
+          "roster_id": 8,
+          "owner": "My Conkey Hurts",
+          "starters": [
+            "6904",
+            "6790",
+            "4866",
+            "8148",
+            "8144",
+            "3214",
+            "5947",
+            "12711",
+            "TB"
+          ],
+          "points": 135.5,
+          "projected_points": null
+        }
+      ]
+    },
+    {
+      "matchup_id": 2,
+      "teams": [
+        {
+          "roster_id": 9,
+          "owner": "Easy as A-B-CeeDee",
+          "starters": [
+            "7523",
+            "9221",
+            "9224",
+            "6786",
+            "9488",
+            "5844",
+            "2449",
+            "6650",
+            "ATL"
+          ],
+          "points": 138.7,
+          "projected_points": null
+        },
+        {
+          "roster_id": 14,
+          "owner": "Delio123",
+          "starters": [
+            "4046",
+            "7611",
+            "8150",
+            "9493",
+            "8126",
+            "1466",
+            "7526",
+            "7839",
+            "CHI"
+          ],
+          "points": 127.46,
+          "projected_points": null
+        }
+      ]
+    },
+    {
+      "matchup_id": 3,
+      "teams": [
+        {
+          "roster_id": 5,
+          "owner": "Robert Boucher Jr.",
+          "starters": [
+            "4984",
+            "9226",
+            "4199",
+            "12514",
+            "5846",
+            "12518",
+            "4098",
+            "2020",
+            "LAR"
+          ],
+          "points": 92.52,
+          "projected_points": null
+        },
+        {
+          "roster_id": 11,
+          "owner": "Jerking goff my dicker",
+          "starters": [
+            "3294",
+            "4034",
+            "12507",
+            "7547",
+            "7525",
+            "11604",
+            "9753",
+            "8259",
+            "NE"
+          ],
+          "points": 105.46,
+          "projected_points": null
+        }
+      ]
+    },
+    {
+      "matchup_id": 4,
+      "teams": [
+        {
+          "roster_id": 1,
+          "owner": "Jonathan Taylor’s Version",
+          "starters": [
+            "12508",
+            "6813",
+            "11584",
+            "7569",
+            "2133",
+            "12506",
+            "12474",
+            "0",
+            "HOU"
+          ],
+          "points": 108.74,
+          "projected_points": null
+        },
+        {
+          "roster_id": 7,
+          "owner": "JefftheBartender",
+          "starters": [
+            "6804",
+            "8138",
+            "12512",
+            "6819",
+            "7564",
+            "10236",
+            "12489",
+            "4227",
+            "GB"
+          ],
+          "points": 107.44,
+          "projected_points": null
+        }
+      ]
+    },
+    {
+      "matchup_id": 5,
+      "teams": [
+        {
+          "roster_id": 4,
+          "owner": "Rome aint built in a day",
+          "starters": [
+            "421",
+            "11655",
+            "5850",
+            "10232",
+            "10229",
+            "7002",
+            "2216",
+            "11533",
+            "WAS"
+          ],
+          "points": 149.12,
+          "projected_points": null
+        },
+        {
+          "roster_id": 10,
+          "owner": "119mph ",
+          "starters": [
+            "11564",
+            "12529",
+            "8408",
+            "9997",
+            "7049",
+            "5001",
+            "11620",
+            "17",
+            "PHI"
+          ],
+          "points": 131.6,
+          "projected_points": null
+        }
+      ]
+    },
+    {
+      "matchup_id": 6,
+      "teams": [
+        {
+          "roster_id": 3,
+          "owner": "Many Men",
+          "starters": [
+            "6770",
+            "8155",
+            "3198",
+            "11638",
+            "4983",
+            "5012",
+            "4037",
+            "4195",
+            "SF"
+          ],
+          "points": 86.5,
+          "projected_points": null
+        },
+        {
+          "roster_id": 13,
+          "owner": "Morgan Morgan & Morgan",
+          "starters": [
+            "12524",
+            "8122",
+            "11586",
+            "7090",
+            "11624",
+            "5022",
+            "5045",
+            "11786",
+            "MIA"
+          ],
+          "points": 94.68,
+          "projected_points": null
+        }
+      ]
+    }
+  ]
+}
